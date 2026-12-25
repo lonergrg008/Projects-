@@ -1,1 +1,3 @@
 # Projects
+Pass is a Python-based password security tool that analyzes password strength, estimates password entropy and theoretical cracking time, and detects weak patterns, repeated characters, and common passwords. It also includes a secure password generator, live strength indicator, password requirements checklist, and options to show, hide, copy, and clear passwords.
+NetScope is a Python-based tool that scans local networks to discover connected devices and display their details. It features an interactive network topology showing the router and connected devices. It also monitors system performance, including CPU, RAM, disk, battery, and network usage.
