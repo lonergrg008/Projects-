@@ -1,3 +1,5 @@
+#This project is about network scanning like which devices are connected to the router or which devices are available in the same router with their mac address, IP address, 
+#model name and many more. There is also graphical topology through which u can see where the devices are connected. You can also see your computer performance. For now this much. Thank you.
 import colorsys
 import ipaddress
 import math
