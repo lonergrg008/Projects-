@@ -1,7 +1,3 @@
-"""File Scanner: storage usage, duplicates, copies, corrupted and fake files.
-Run: python file_scanner.py     (optional, better image checks: pip install pillow)
-Read-only: it never changes or deletes your files.
-"""
 import csv, gzip, hashlib, os, queue, re, stat, string, subprocess, sys, threading, time, zipfile
 from concurrent.futures import ThreadPoolExecutor
 import tkinter as tk
@@ -13,7 +9,7 @@ except ImportError:
     Image = None
 
 CHUNK = 1024 * 1024
-WORKERS = 8           # files processed in parallel
+WORKERS = 8           
 SAMPLE = 64 * 1024
 SKIP = {"/proc", "/sys", "/dev", "/run"}
 ZIPS = {".zip", ".docx", ".xlsx", ".pptx", ".jar", ".apk"}
@@ -120,7 +116,7 @@ def parallel(fn, items, label, report, stop):
 
 def find(roots, report, stop):
     files, skipped = [], []
-    report(files)                      # the window reads this list while it grows
+    report(files)
     pending = list(roots)
     while pending and not stop.is_set():
         folder = pending.pop()
@@ -499,7 +495,7 @@ if __name__ == "__main__":
     app = App()
     try:
         app.mainloop()
-    except KeyboardInterrupt:      # Ctrl+C in the terminal
+    except KeyboardInterrupt:     
         pass
     finally:
         app.stop.set()
